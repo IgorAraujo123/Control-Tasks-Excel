@@ -1,3 +1,19 @@
-# Control Tasks
+# Controle de tarefas
 
-Um controle de atividades feito no excel, esse controle consiste em definir uma tarefa e atribuir a determinado pessoa nessa planilha do excel possui uma seleção de progresso de atividades sendo elas Not Yet Started(possui uma coloração vermelha), In Progress(possui uma coloração amarela) e Ready(possui uma coloração verde).
+## Introdução
+O plano do négocio tem como finalidade ajudar na organização de um empresa 
+
+## Objetivos
+Fazer organização dos dados<br>
+Criar validação dos dados<br>
+Definir nomes dos status<br>
+Definir cores para status de progresso
+
+## Dados
+45 linhas<br>
+5 colunas
+
+## Resultados
+Definir uma tarefa a determinado pessoa<br>
+Organização de atividades<br>
+Acompanhar progresso das atividades
